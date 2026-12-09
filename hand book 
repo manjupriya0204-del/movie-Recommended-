@@ -1,0 +1,145 @@
+Ithaan da! *Movie Recommender - HANDBOOK*! Itha `README.md` nu pota pothum, GitHub-la azhaga theriyum!
+🎬 MOVIE RECOMMENDER - HANDBOOK
+Simple C Project for Beginners
+
+👤 Author: manjupriya0204
+💻 Language: C Language
+📚 Project: Movie Recommender
+
+---
+
+💻 How to Run This Project
+
+Option 1: Online Compiler (Mobile)
+1. Copy `main.c` code
+2. Go to programiz.com/c-programming/online-compiler
+3. Paste and Tap Run
+
+Option 2: On Computer
+```bash
+gcc main.c -o movie
+./movie
+Option 3: On Mobile App
+Install *Cxxdroid* from Play Store > Open `main.c` > Tap Run
+
+---
+
+📚 What You Will Learn
+
+1. How to use `switch case` in C
+2. How to use `do-while loop` for menu
+3. How to use `struct` & Data Members
+4. How to use `strstr()` for searching
+5. How to make a simple GitHub project
+6. How Movie Recommender works in C language
+
+---
+
+🎬 What is Movie Recommender?
+
+Enna padam paakalam nu theriyala na, un mood + genre vachu best padam sollura app thaan Movie Recommender.
+
+> *MOOD + GENRE + TIME = PERFECT MOVIE*
+
+*Example:*
+
+*Bad Way:* "Enna padam paakalam?" - 1 mani neram theduve!
+
+*Good Way:* "Comedy genre la 3 best padam sollu" - 1 min la mudinjidum!
+
+---
+
+🎭 Genres in This Project
+No	Genre	Best Movie
+1	Comedy	Comali, Doctor, 3 Idiots
+2	Action	Vikram, Jailer, Leo
+3	Horror	Aranmanai, Pizza, Demonte Colony
+4	Love	96, Premam, Sita Ramam
+5	Thriller	Ratsasan, Kaithi, Vikram Vedha
+6	Animation	Coco, Spider-Verse
+7	Crime	Dhuruvangal 16, Vikram Vedha
+---
+
+🌙 Movie Night Planner
+
+Family Night
+- 3 Idiots
+- Coco
+- Jailer
+
+Friends Night
+- Vikram
+- Kaithi
+- Doctor
+
+Alone Night
+- Ratsasan
+- Pizza
+- 96
+
+---
+
+⚡ Quick Guide
+
+*Time Illana:*
+- Demonte Colony - 1 hr 56 mins
+- Coco - 1 hr 45 mins
+- Dhuruvangal 16 - 1 hr 42 mins
+
+*Mood Sari Illana:*
+- Comali
+- Doctor
+- 3 Idiots
+
+*Top Rated 8+:*
+- Sita Ramam - 8.6
+- 96 - 8.5
+- Kaithi - 8.4
+
+---
+
+🧠 C Concepts Used
+struct Movie {
+    char name[50];      // Data Member
+    char genre[30];     // Data Member
+    char duration[20];  // Data Member
+    char rating[10];    // Data Member
+    char type[20];      // Data Member
+};
+- `showMovie()` - Function to display movie
+- `strstr()` - To search by genre
+- `rand()` - For Surprise Movie
+- `switch case` - For menu
+- `do-while` - To run again and again
+
+---
+
+📁 Project Structure
+movie-recommender/
+├── main.c
+├── README.md       <-- Ithu thaan Handbook!
+└── MAIN_BOOK.md    <-- Full Book
+---
+
+🚀 Future Ideas
+
+1. Tamil / English / Hindi nu pirichu kaatradhu
+2. Watchlist add pannuradhu
+3. User rating vachu recommend pannuradhu
+
+---
+
+_Popcorn Ready Pannidu, Padam Paakalam! 🍿_
+
+**GitHub-la epdi podanum?**
+1. Repo la **Add file > Create new file**
+2. Name: `README.md`
+3. Mela irukura full-a paste pannu
+4. **Commit changes**
+
+Ippo un GitHub-la full set irukum:
+- `main.c` = Code
+- `README.md` = Handbook 🏆
+- `MAIN_BOOK.md` = Main Book
+
+Vera ethachu venuma? `main.c` mattum thirumba venumna sollu!
