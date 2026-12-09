@@ -1,0 +1,261 @@
+🎬 MOVIE RECOMMENDER - MAIN BOOK
+The Complete Handbook
+
+👤 Author: manjupriya0204
+💻 Language: C Language
+📚 Project: Movie Recommender
+
+---
+
+PART 1: INTRODUCTION
+
+1.1 Movie Recommender na Enna?
+Enna padam paakalam nu theriyala na, un mood + genre vachu best padam sollura app thaan Movie Recommender.
+
+Namma ellarum daily face pannura problem:
+"Enna padam paakalam?"
+"Netflix la 1 mani neram theditu, kadasiya onnum paakama thoongidurom!"
+
+Adhuku answer thaan indha project.
+
+1.2 Yaaruku Use Aagum?
+1. Students - Free time la padam paaka
+2. Family - Weekend la ellam sernthu paaka
+3. Friends - Movie night ku
+4. Mood sari illa na - Comedy paathu sirikka
+
+1.3 Formula
+> MOOD + GENRE + TIME = PERFECT MOVIE
+
+---
+
+PART 2: BASIC CONCEPTS
+
+2.1 Movie na Enna?
+Oru Movie ku 5 mukkiyamana vishayam iruku. Idha thaan namma C la Data Members nu solluvom.
+
+| Data Member | Example |
+| :--- | :--- |
+| name | Vikram |
+| genre | Action |
+| duration | 2 hrs 50 mins |
+| rating | 8.4 / 10 |
+| mood | Mass / Thrill |
+
+2.2 Data Member na Enna?
+Oru Struct / Class kulla irukura variable thaan Data Member.
+
+```c
+struct Movie {
+    char name[50];      // Data Member
+    char genre[30];     // Data Member
+    char duration[20];  // Data Member
+    char rating[10];    // Data Member
+    char mood[30];      // Data Member
+};
+2.3 Function na Enna?
+Oru velaya seyyura block thaan Function.
+Indha project la `showMovie()` nu oru function iruku. Adhu movie ah azhaga kaatum.
+
+---
+
+PART 3: GENRE GUIDE - MAIN PART
+
+3.1 Comedy Irundha Enna Paakalam?
+1. *Comali*
+   Genre: Comedy | Duration: 2 hrs 20 mins | Rating: 7.4
+   Mood: Sirikka venum na idhu thaan! Ravi Mohan super!
+
+2. *Doctor*
+   Genre: Comedy + Action | Duration: 2 hrs 30 mins | Rating: 7.5
+   Mood: Comedy + Mass mix venum na idhu!
+
+3. *3 Idiots*
+   Genre: Comedy + Drama | Duration: 2 hrs 50 mins | Rating: 8.4
+   Mood: Friends oda paakalam, sirippu + emotion!
+
+3.2 Action Irundha Enna Paakalam?
+1. *Vikram*
+   Genre: Action | Duration: 2 hrs 50 mins | Rating: 8.3
+   Mood: Mass + BGM vera level! Kamal, Fahadh, Vijay Sethupathi!
+
+2. *Jailer*
+   Genre: Action + Comedy | Duration: 2 hrs 45 mins | Rating: 7.1
+   Mood: Rajini style + family comedy!
+
+3. *Leo*
+   Genre: Action | Duration: 2 hrs 44 mins | Rating: 7.2
+   Mood: Vijay mass, full action!
+
+3.3 Horror Irundha Enna Paakalam?
+1. *Aranmanai*
+   Genre: Horror + Comedy | Duration: 2 hrs 50 mins | Rating: 6.0
+   Mood: Bayam + Sirippu rendu sernthu!
+
+2. *Pizza*
+   Genre: Horror + Thriller | Duration: 2 hrs 7 mins | Rating: 7.8
+   Mood: Night la thaniya paatha bayam guarantee!
+
+3. *Demonte Colony*
+   Genre: Horror | Duration: 1 hr 56 mins | Rating: 7.3
+   Mood: Real story maathiri bayam!
+
+3.4 Love Irundha Enna Paakalam?
+1. *96*
+   Genre: Love | Duration: 2 hrs 38 mins | Rating: 8.5
+   Mood: School love, azhugai varum!
+
+2. *Premam*
+   Genre: Love + Comedy | Duration: 2 hrs 36 mins | Rating: 8.3
+   Mood: College love, super songs!
+
+3. *Sita Ramam*
+   Genre: Love + Drama | Duration: 2 hrs 43 mins | Rating: 8.6
+   Mood: Feel good love story!
+
+3.5 Thriller Irundha Enna Paakalam?
+1. *Ratsasan*
+   Genre: Thriller | Duration: 2 hrs 50 mins | Rating: 8.3
+   Mood: Seat nuni la ukkanthupinga! Twist mela twist!
+
+2. *Kaithi*
+   Genre: Thriller + Action | Duration: 2 hrs 25 mins | Rating: 8.4
+   Mood: Oru night fulla nadakkura kadhai!
+
+3. *Vikram Vedha*
+   Genre: Thriller | Duration: 2 hrs 27 mins | Rating: 8.2
+   Mood: Yaaru nallavan, yaaru kettavan nu theriyadhu!
+
+3.6 Animation Irundha Enna Paakalam?
+1. *Coco*
+   Genre: Animation | Duration: 1 hr 45 mins | Rating: 8.4
+   Mood: Family oda paakalam, super emotion!
+
+2. *Spider-Man: Into the Spider-Verse*
+   Genre: Animation + Action | Duration: 1 hr 57 mins | Rating: 8.4
+   Mood: Vera level animation!
+
+3.7 Crime Irundha Enna Paakalam?
+1. *Vikram Vedha* - Already Thriller la iruku
+2. *Dhuruvangal 16*
+   Genre: Crime + Thriller | Duration: 1 hr 42 mins | Rating: 7.9
+   Mood: Small budget, periya twist!
+
+---
+
+PART 4: MOVIE NIGHT PLANNER
+
+4.1 Family Night - Veetla Ellam Serndhu 👨‍👩‍👧
+Family oda light ah paakanum.
+- 3 Idiots - Comedy + Emotion
+- Coco - Animation
+- Jailer - Mass + Comedy
+
+4.2 Friends Night - Friends Oda ☀️
+Friends oda mass ah paakanum.
+- Vikram - Mass
+- Kaithi - Thriller
+- Doctor - Comedy
+
+4.3 Alone Night - Thaniya 🌙
+Thaniya thrill ah paakanum.
+- Ratsasan - Thriller
+- Pizza - Horror
+- 96 - Feel Good Love
+
+---
+
+PART 5: QUICK & MOOD GUIDE
+
+5.1 2 Mani Kulla Mudiyura Padam ⚡
+Time illana idha paaru:
+1. Demonte Colony - 1 hr 56 mins
+2. Spider-Verse - 1 hr 57 mins
+3. Pizza - 2 hrs 7 mins
+
+5.2 Mood Sari Illana - Sirikka Venum Na
+1. Comali
+2. Doctor
+3. 3 Idiots
+
+5.3 Top Rated Movies - 8+ Rating
+1. Sita Ramam - 8.6
+2. 96 - 8.5
+3. 3 Idiots - 8.4
+4. Kaithi - 8.4
+5. Vikram - 8.3
+
+---
+
+PART 6: COMMON MISTAKES
+
+1. _Thappu:_ Trailer paakama padam select pannuradhu
+   _Correct:_ 1 min trailer paathu mood check pannu
+
+2. _Thappu:_ Rating mattum paathu paakkuradhu
+   _Correct:_ Genre + Mood-um paaru
+
+3. _Thappu:_ 1 mani neram thedite irukkuradhu
+   _Correct:_ Recommender la genre kuduthu 1 min la select pannidu
+
+4. _Thappu:_ Spoiler paathuradhu
+   _Correct:_ Twist padam na review paakatha!
+
+---
+
+PART 7: PROJECT EXPLANATION
+
+7.1 Project la Enna Enna Iruku?
+1. Genre vachu Thedu - 7 Genres
+2. Ellam Movies Paaru
+3. Family / Friends / Alone Movie Night Planner
+4. Quick Movies - 2 Mani Kulla
+5. Surprise Movie
+6. Rating + Duration kaatum
+
+7.2 Enna Kathukalam?
+1. How to use if-else in real project
+2. How to use string in C - strstr()
+3. How to use functions in C
+4. How to use struct & Data Members
+5. How to make menu based app in C
+
+7.3 How to Run?
+gcc main.c -o movie
+./movie
+---
+
+PART 8: FUTURE IDEAS
+
+Indha project ah innum perusa pannalam:
+1. Tamil / English / Hindi nu pirichu kaatradhu
+2. Watchlist add pannuradhu
+3. User rating kudutha recommend pannuradhu
+4. Top 10 IMDb list add pannuradhu
+5. Poster kooda kaatura app ah mathuradhu
+
+---
+
+CONCLUSION
+
+Movie Recommender na periya vishayam illa. Enna mood la iruka nu paathu, adha vachu perfect padam solli tharadhu thaan.
+
+_Nee Ippo Enna Kathukita?_
+1. Genre vachu movie kandupudikira method
+2. Movie Night plan pannuradhu
+3. Mood vachu movie select pannuradhu
+4. C la Data Member, Function, Struct epdi use pannuradhu
+
+_Popcorn Ready Pannidu, Padam Paakalam! 🍿_
+
+---
+👤 Author: manjupriya0204
+📚 Movie Recommender - Main Book
+
+**GitHub-la epdi podanum?**
+1. Repo la poi **Add file > Create new file**
+2. Name: `MAIN_BOOK.md`
+3. Mela irukura full-a paste pannu
+4. **Commit changes**
+
+Mudinjiduchu! 🏆
